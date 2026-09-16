@@ -15,19 +15,19 @@ functions:
   - name: Design
     patterns: ["designer", "\\bUX\\b", "\\bUI\\b", "design lead", "brand design"]
   - name: Sales
-    patterns: ["sales", "account executive", "business development", "\\bSDR\\b", "\\bBDR\\b", "solutions? engineer", "pre-?sales", "revenue"]
+    patterns: ["sales", "account executive", "business development", "\\bSDR\\b", "\\bBDR\\b", "solutions? engineer", "pre-?sales", "revenue", "lead generation", "vendas"]
   - name: Marketing
-    patterns: ["marketing", "\\bSEO\\b", "content", "growth", "demand generation", "social media", "brand", "communications", "\\bPR\\b", "copywriter"]
+    patterns: ["marketing", "\\bSEO\\b", "content", "growth", "demand generation", "social media", "brand", "communications", "\\bPR\\b", "public relations", "copywriter"]
   - name: Customer Success
-    patterns: ["customer success", "account manager", "onboarding", "renewal"]
+    patterns: ["customer success", "account manager", "account management", "onboarding", "renewal"]
   - name: Customer Support
     patterns: ["support", "happiness", "customer service", "customer care", "technical account", "help ?desk"]
   - name: Finance
     # "billing" excludes billing-engineering roles, which are Engineering jobs
     # that happen to own the billing domain (e.g. "Software Engineer, Billing Engineering").
-    patterns: ["finance", "accountant", "accounting", "payroll", "\\bFP&A\\b", "controller", "billing(?! ?engineer)", "\\bCFO\\b"]
+    patterns: ["finance", "accountant", "accounting", "payroll", "\\bFP&A\\b", "controller", "billing(?! ?engineer)", "\\bCFO\\b", "treasury", "controladoria"]
   - name: HR / People
-    patterns: ["recruiter", "recruiting", "talent", "people operations", "human resources", "\\bHR\\b", "learning and development"]
+    patterns: ["recruiter", "recruiting", "talent", "people operations", "human resources", "employee experience", "\\bHR\\b", "learning and development"]
   - name: Legal / Compliance
     patterns: ["legal", "counsel", "paralegal", "privacy", "compliance"]
   # Deliberately late: "engineer"/"developer" are greedy, so specific functions

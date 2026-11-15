@@ -25,7 +25,7 @@ functions:
   - name: Finance
     # "billing" excludes billing-engineering roles, which are Engineering jobs
     # that happen to own the billing domain (e.g. "Software Engineer, Billing Engineering").
-    patterns: ["finance", "accountant", "accounting", "payroll", "\\bFP&A\\b", "controller", "billing(?! ?engineer)", "\\bCFO\\b", "treasury", "controladoria"]
+    patterns: ["finance", "financial analyst", "financial planning", "accountant", "accounting", "payroll", "\\bFP&A\\b", "controller", "billing(?! ?engineer)", "\\bCFO\\b", "treasury", "controladoria"]
   - name: HR / People
     patterns: ["recruiter", "recruiting", "talent", "people operations", "human resources", "employee experience", "\\bHR\\b", "learning and development"]
   - name: Legal / Compliance

@@ -1,93 +1,98 @@
 skill,current_demand_rate,previous_demand_rate,change_pp,current_rank,previous_rank,status
-Python,0.0,33.1,-33.1,,1,gone
-Observability,0.0,32.4,-32.4,,2,gone
-WordPress,0.0,25.1,-25.1,,3,gone
-Kubernetes,0.0,24.0,-24.0,,4,gone
-Go,0.0,21.8,-21.8,,5,gone
-AWS,0.0,21.5,-21.5,,6,gone
-LLMs,0.0,21.5,-21.5,,7,gone
-CI/CD,0.0,17.8,-17.8,,8,gone
-Linux,0.0,17.8,-17.8,,9,gone
-Google Cloud,0.0,15.6,-15.6,,10,gone
-Terraform,0.0,15.3,-15.3,,11,gone
-MySQL,0.0,13.1,-13.1,,12,gone
-Incident Response,0.0,12.7,-12.7,,13,gone
-Microsoft Azure,0.0,12.0,-12.0,,14,gone
-JavaScript,0.0,11.3,-11.3,,15,gone
-Docker,0.0,10.2,-10.2,,16,gone
-SQL,0.0,10.2,-10.2,,17,gone
-Salesforce,0.0,9.8,-9.8,,18,gone
-Customer Success,0.0,9.5,-9.5,,19,gone
-Node.js,0.0,9.5,-9.5,,20,gone
-Product Management,0.0,9.1,-9.1,,21,gone
-RAG,0.0,8.7,-8.7,,22,gone
-PHP,0.0,8.0,-8.0,,23,gone
-Bash,0.0,7.6,-7.6,,24,gone
-PostgreSQL,0.0,7.6,-7.6,,25,gone
-DNS,0.0,7.3,-7.3,,26,gone
-Machine Learning,0.0,7.3,-7.3,,27,gone
-Technical Support,0.0,7.3,-7.3,,28,gone
-Ansible,0.0,6.9,-6.9,,29,gone
-Git,0.0,6.9,-6.9,,30,gone
-WooCommerce,0.0,6.9,-6.9,,31,gone
-Next.js,0.0,6.5,-6.5,,32,gone
-Redis,0.0,6.5,-6.5,,33,gone
-TypeScript,0.0,6.5,-6.5,,34,gone
-Account Management,0.0,6.2,-6.2,,35,gone
-Java,0.0,6.2,-6.2,,36,gone
-Prometheus,0.0,5.8,-5.8,,37,gone
-Grafana,0.0,5.5,-5.5,,38,gone
-Apache Kafka,0.0,5.1,-5.1,,39,gone
-AI Agents,0.0,4.7,-4.7,,40,gone
-Apache,0.0,4.7,-4.7,,41,gone
-Helm,0.0,4.7,-4.7,,42,gone
-OpenTelemetry,0.0,4.7,-4.7,,43,gone
-Cloudflare,0.0,4.4,-4.4,,44,gone
-MongoDB,0.0,4.4,-4.4,,45,gone
-Partnerships,0.0,4.4,-4.4,,46,gone
-GitHub Actions,0.0,3.6,-3.6,,47,gone
-React,0.0,3.6,-3.6,,48,gone
-Project Management,0.0,3.3,-3.3,,49,gone
-Generative AI,0.0,2.9,-2.9,,50,gone
-GraphQL,0.0,2.9,-2.9,,51,gone
-HubSpot,0.0,2.9,-2.9,,52,gone
-MariaDB,0.0,2.9,-2.9,,53,gone
-Ruby,0.0,2.9,-2.9,,54,gone
-Rust,0.0,2.9,-2.9,,55,gone
-cPanel,0.0,2.9,-2.9,,56,gone
-CDN,0.0,2.5,-2.5,,57,gone
-Jenkins,0.0,2.5,-2.5,,58,gone
-SIEM,0.0,2.5,-2.5,,59,gone
-SOC 2,0.0,2.5,-2.5,,60,gone
-Vector Databases,0.0,2.5,-2.5,,61,gone
-WAF,0.0,2.5,-2.5,,62,gone
-Nginx,0.0,2.2,-2.2,,63,gone
-PyTorch,0.0,2.2,-2.2,,64,gone
-TensorFlow,0.0,2.2,-2.2,,65,gone
-WordPress VIP,0.0,2.2,-2.2,,66,gone
-Application Security,0.0,1.8,-1.8,,67,gone
-Looker,0.0,1.8,-1.8,,68,gone
-WP-CLI,0.0,1.8,-1.8,,69,gone
+AWS,14.6,21.5,-6.9,9,6,continuing
+Python,26.8,33.1,-6.3,3,1,continuing
+Terraform,9.8,15.3,-5.5,16,11,continuing
+Incident Response,7.3,12.7,-5.4,27,13,continuing
+WordPress,20.3,25.1,-4.8,6,3,continuing
+Google Cloud,11.8,15.6,-3.8,11,10,continuing
+Partnerships,8.1,4.4,3.7,26,46,continuing
+LLMs,17.9,21.5,-3.6,8,7,continuing
+AI Agents,8.1,4.7,3.4,23,40,continuing
+WooCommerce,3.7,6.9,-3.2,47,31,continuing
+PostgreSQL,4.5,7.6,-3.1,38,25,continuing
+Java,3.3,6.2,-2.9,50,36,continuing
+Kubernetes,26.8,24.0,2.8,2,4,continuing
+SQL,13.0,10.2,2.8,10,17,continuing
+Microsoft Azure,9.3,12.0,-2.7,20,14,continuing
+OpenTelemetry,2.0,4.7,-2.7,63,43,continuing
+Risk Management,4.1,1.5,2.6,42,74,continuing
+CI/CD,20.3,17.8,2.5,4,8,continuing
+Git,9.3,6.9,2.4,18,30,continuing
+Machine Learning,4.9,7.3,-2.4,34,27,continuing
+Next.js,4.1,6.5,-2.4,41,32,continuing
+C++,3.7,1.5,2.2,43,72,continuing
+Snowflake,3.3,1.1,2.2,51,82,continuing
+Project Management,1.2,3.3,-2.1,73,49,continuing
+DNS,9.3,7.3,2.0,17,26,continuing
+JavaScript,9.3,11.3,-2.0,19,15,continuing
+Redis,4.5,6.5,-2.0,39,33,continuing
+Product Management,11.0,9.1,1.9,14,21,continuing
+RAG,6.9,8.7,-1.8,29,22,continuing
+WordPress VIP,0.4,2.2,-1.8,89,66,continuing
+MySQL,11.4,13.1,-1.7,12,12,continuing
+Observability,34.1,32.4,1.7,1,2,continuing
+SIEM,0.8,2.5,-1.7,77,59,continuing
+GitHub Actions,2.0,3.6,-1.6,62,47,continuing
+TypeScript,4.9,6.5,-1.6,37,34,continuing
 Argo CD,0.0,1.5,-1.5,,70,gone
 C#,0.0,1.5,-1.5,,71,gone
-C++,0.0,1.5,-1.5,,72,gone
-Datadog,0.0,1.5,-1.5,,73,gone
-Risk Management,0.0,1.5,-1.5,,74,gone
+Go,20.3,21.8,-1.5,5,5,continuing
+Grafana,4.1,5.5,-1.4,40,38,continuing
+Looker,0.4,1.8,-1.4,83,68,continuing
+Node.js,8.1,9.5,-1.4,24,20,continuing
+Account Management,4.9,6.2,-1.3,32,35,continuing
+Linux,19.1,17.8,1.3,7,9,continuing
+React,4.9,3.6,1.3,36,48,continuing
+Ansible,5.7,6.9,-1.2,30,29,continuing
+CDN,3.7,2.5,1.2,44,57,continuing
+ISO 27001,1.6,0.4,1.2,69,89,continuing
+Technical Support,8.5,7.3,1.2,22,28,continuing
+Cloudflare,3.3,4.4,-1.1,48,44,continuing
 DDoS Mitigation,0.0,1.1,-1.1,,75,gone
 Elasticsearch,0.0,1.1,-1.1,,76,gone
-GDPR,0.0,1.1,-1.1,,77,gone
-MLOps,0.0,1.1,-1.1,,78,gone
 Penetration Testing,0.0,1.1,-1.1,,79,gone
-Prompt Engineering,0.0,1.1,-1.1,,80,gone
-SEO,0.0,1.1,-1.1,,81,gone
-Snowflake,0.0,1.1,-1.1,,82,gone
-Gutenberg,0.0,0.7,-0.7,,83,gone
-Load Balancing,0.0,0.7,-0.7,,84,gone
-Memcached,0.0,0.7,-0.7,,85,gone
-PCI DSS,0.0,0.7,-0.7,,86,gone
-Plesk,0.0,0.7,-0.7,,87,gone
+Helm,3.7,4.7,-1.0,45,42,continuing
+Jenkins,1.6,2.5,-0.9,70,58,continuing
+Prometheus,4.9,5.8,-0.9,35,37,continuing
+Prompt Engineering,2.0,1.1,0.9,64,80,continuing
+SEO,2.0,1.1,0.9,65,81,continuing
+Content Marketing,0.8,0.0,0.8,75,,new
+Docker,11.0,10.2,0.8,13,16,continuing
+Bash,6.9,7.6,-0.7,28,24,continuing
+GDPR,0.4,1.1,-0.7,80,77,continuing
+MongoDB,3.7,4.4,-0.7,46,45,continuing
+Apache,5.3,4.7,0.6,31,41,continuing
+WP-CLI,1.2,1.8,-0.6,74,69,continuing
+GraphQL,2.4,2.9,-0.5,56,51,continuing
+HubSpot,2.4,2.9,-0.5,57,52,continuing
+MLOps,1.6,1.1,0.5,71,78,continuing
+MariaDB,2.4,2.9,-0.5,58,53,continuing
+SOC 2,2.0,2.5,-0.5,66,60,continuing
+Salesforce,9.3,9.8,-0.5,21,18,continuing
+WAF,2.0,2.5,-0.5,68,62,continuing
 B2B Sales,0.0,0.4,-0.4,,88,gone
-ISO 27001,0.0,0.4,-0.4,,89,gone
+Generative AI,3.3,2.9,0.4,49,50,continuing
 Laravel,0.0,0.4,-0.4,,90,gone
-Tableau,0.0,0.4,-0.4,,91,gone
-WordPress Multisite,0.0,0.4,-0.4,,92,gone
+Performance Marketing,0.4,0.0,0.4,86,,new
+Power BI,0.4,0.0,0.4,87,,new
+Tableau,0.8,0.4,0.4,78,91,continuing
+Vue.js,0.4,0.0,0.4,88,,new
+WordPress Multisite,0.8,0.4,0.4,79,92,continuing
+dbt,0.4,0.0,0.4,90,,new
+Customer Success,9.8,9.5,0.3,15,19,continuing
+Datadog,1.2,1.5,-0.3,72,73,continuing
+Gutenberg,0.4,0.7,-0.3,81,83,continuing
+Load Balancing,0.4,0.7,-0.3,82,84,continuing
+Memcached,0.4,0.7,-0.3,84,85,continuing
+PCI DSS,0.4,0.7,-0.3,85,86,continuing
+Vector Databases,2.8,2.5,0.3,54,61,continuing
+Apache Kafka,4.9,5.1,-0.2,33,39,continuing
+Application Security,2.0,1.8,0.2,61,67,continuing
+Nginx,2.4,2.2,0.2,59,63,continuing
+PyTorch,2.4,2.2,0.2,60,64,continuing
+TensorFlow,2.0,2.2,-0.2,67,65,continuing
+PHP,8.1,8.0,0.1,25,23,continuing
+Plesk,0.8,0.7,0.1,76,87,continuing
+Ruby,2.8,2.9,-0.1,52,54,continuing
+Rust,2.8,2.9,-0.1,53,55,continuing
+cPanel,2.8,2.9,-0.1,55,56,continuing

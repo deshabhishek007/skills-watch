@@ -124,7 +124,10 @@ Business:
   - SEO
   - Performance Marketing
   - Content Marketing
-  - Customer Success
+  - name: Customer Success
+    # DigitalOcean added a values line to every posting from Nov 2026 ("ownership of
+    # our products, customer success, and team culture"); it is not a skill ask.
+    match: "customer success(?!, and team culture)"
   - Technical Support
   - Partnerships
   - Salesforce

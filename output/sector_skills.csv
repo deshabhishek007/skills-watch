@@ -1,1 +1,91 @@
 snapshot_date,sector,skill,category,jobs_requiring_skill,jobs_analysed,demand_rate
+2026-11-15,Managed WordPress Hosting,Observability,Infrastructure,84,246,34.1
+2026-11-15,Managed WordPress Hosting,Kubernetes,Infrastructure,66,246,26.8
+2026-11-15,Managed WordPress Hosting,Python,Programming,66,246,26.8
+2026-11-15,Managed WordPress Hosting,CI/CD,Infrastructure,50,246,20.3
+2026-11-15,Managed WordPress Hosting,Go,Programming,50,246,20.3
+2026-11-15,Managed WordPress Hosting,WordPress,WordPress,50,246,20.3
+2026-11-15,Managed WordPress Hosting,Linux,Infrastructure,47,246,19.1
+2026-11-15,Managed WordPress Hosting,LLMs,AI,44,246,17.9
+2026-11-15,Managed WordPress Hosting,AWS,Cloud,36,246,14.6
+2026-11-15,Managed WordPress Hosting,SQL,Data,32,246,13.0
+2026-11-15,Managed WordPress Hosting,Google Cloud,Cloud,29,246,11.8
+2026-11-15,Managed WordPress Hosting,MySQL,Data,28,246,11.4
+2026-11-15,Managed WordPress Hosting,Docker,Infrastructure,27,246,11.0
+2026-11-15,Managed WordPress Hosting,Product Management,Business,27,246,11.0
+2026-11-15,Managed WordPress Hosting,Customer Success,Business,24,246,9.8
+2026-11-15,Managed WordPress Hosting,Terraform,Infrastructure,24,246,9.8
+2026-11-15,Managed WordPress Hosting,DNS,Infrastructure,23,246,9.3
+2026-11-15,Managed WordPress Hosting,Git,Infrastructure,23,246,9.3
+2026-11-15,Managed WordPress Hosting,JavaScript,Programming,23,246,9.3
+2026-11-15,Managed WordPress Hosting,Microsoft Azure,Cloud,23,246,9.3
+2026-11-15,Managed WordPress Hosting,Salesforce,Business,23,246,9.3
+2026-11-15,Managed WordPress Hosting,Technical Support,Business,21,246,8.5
+2026-11-15,Managed WordPress Hosting,AI Agents,AI,20,246,8.1
+2026-11-15,Managed WordPress Hosting,Node.js,Programming,20,246,8.1
+2026-11-15,Managed WordPress Hosting,PHP,Programming,20,246,8.1
+2026-11-15,Managed WordPress Hosting,Partnerships,Business,20,246,8.1
+2026-11-15,Managed WordPress Hosting,Incident Response,Security,18,246,7.3
+2026-11-15,Managed WordPress Hosting,Bash,Programming,17,246,6.9
+2026-11-15,Managed WordPress Hosting,RAG,AI,17,246,6.9
+2026-11-15,Managed WordPress Hosting,Ansible,Infrastructure,14,246,5.7
+2026-11-15,Managed WordPress Hosting,Apache,Infrastructure,13,246,5.3
+2026-11-15,Managed WordPress Hosting,Account Management,Business,12,246,4.9
+2026-11-15,Managed WordPress Hosting,Apache Kafka,Data,12,246,4.9
+2026-11-15,Managed WordPress Hosting,Machine Learning,AI,12,246,4.9
+2026-11-15,Managed WordPress Hosting,Prometheus,Infrastructure,12,246,4.9
+2026-11-15,Managed WordPress Hosting,React,Programming,12,246,4.9
+2026-11-15,Managed WordPress Hosting,TypeScript,Programming,12,246,4.9
+2026-11-15,Managed WordPress Hosting,PostgreSQL,Data,11,246,4.5
+2026-11-15,Managed WordPress Hosting,Redis,Data,11,246,4.5
+2026-11-15,Managed WordPress Hosting,Grafana,Infrastructure,10,246,4.1
+2026-11-15,Managed WordPress Hosting,Next.js,Programming,10,246,4.1
+2026-11-15,Managed WordPress Hosting,Risk Management,Business,10,246,4.1
+2026-11-15,Managed WordPress Hosting,C++,Programming,9,246,3.7
+2026-11-15,Managed WordPress Hosting,CDN,Infrastructure,9,246,3.7
+2026-11-15,Managed WordPress Hosting,Helm,Infrastructure,9,246,3.7
+2026-11-15,Managed WordPress Hosting,MongoDB,Data,9,246,3.7
+2026-11-15,Managed WordPress Hosting,WooCommerce,WordPress,9,246,3.7
+2026-11-15,Managed WordPress Hosting,Cloudflare,Cloud,8,246,3.3
+2026-11-15,Managed WordPress Hosting,Generative AI,AI,8,246,3.3
+2026-11-15,Managed WordPress Hosting,Java,Programming,8,246,3.3
+2026-11-15,Managed WordPress Hosting,Snowflake,Data,8,246,3.3
+2026-11-15,Managed WordPress Hosting,Ruby,Programming,7,246,2.8
+2026-11-15,Managed WordPress Hosting,Rust,Programming,7,246,2.8
+2026-11-15,Managed WordPress Hosting,Vector Databases,AI,7,246,2.8
+2026-11-15,Managed WordPress Hosting,cPanel,Infrastructure,7,246,2.8
+2026-11-15,Managed WordPress Hosting,GraphQL,Programming,6,246,2.4
+2026-11-15,Managed WordPress Hosting,HubSpot,Business,6,246,2.4
+2026-11-15,Managed WordPress Hosting,MariaDB,Data,6,246,2.4
+2026-11-15,Managed WordPress Hosting,Nginx,Infrastructure,6,246,2.4
+2026-11-15,Managed WordPress Hosting,PyTorch,AI,6,246,2.4
+2026-11-15,Managed WordPress Hosting,Application Security,Security,5,246,2.0
+2026-11-15,Managed WordPress Hosting,GitHub Actions,Infrastructure,5,246,2.0
+2026-11-15,Managed WordPress Hosting,OpenTelemetry,Infrastructure,5,246,2.0
+2026-11-15,Managed WordPress Hosting,Prompt Engineering,AI,5,246,2.0
+2026-11-15,Managed WordPress Hosting,SEO,Business,5,246,2.0
+2026-11-15,Managed WordPress Hosting,SOC 2,Security,5,246,2.0
+2026-11-15,Managed WordPress Hosting,TensorFlow,AI,5,246,2.0
+2026-11-15,Managed WordPress Hosting,WAF,Security,5,246,2.0
+2026-11-15,Managed WordPress Hosting,ISO 27001,Security,4,246,1.6
+2026-11-15,Managed WordPress Hosting,Jenkins,Infrastructure,4,246,1.6
+2026-11-15,Managed WordPress Hosting,MLOps,AI,4,246,1.6
+2026-11-15,Managed WordPress Hosting,Datadog,Infrastructure,3,246,1.2
+2026-11-15,Managed WordPress Hosting,Project Management,Business,3,246,1.2
+2026-11-15,Managed WordPress Hosting,WP-CLI,WordPress,3,246,1.2
+2026-11-15,Managed WordPress Hosting,Content Marketing,Business,2,246,0.8
+2026-11-15,Managed WordPress Hosting,Plesk,Infrastructure,2,246,0.8
+2026-11-15,Managed WordPress Hosting,SIEM,Security,2,246,0.8
+2026-11-15,Managed WordPress Hosting,Tableau,Data,2,246,0.8
+2026-11-15,Managed WordPress Hosting,WordPress Multisite,WordPress,2,246,0.8
+2026-11-15,Managed WordPress Hosting,GDPR,Security,1,246,0.4
+2026-11-15,Managed WordPress Hosting,Gutenberg,WordPress,1,246,0.4
+2026-11-15,Managed WordPress Hosting,Load Balancing,Infrastructure,1,246,0.4
+2026-11-15,Managed WordPress Hosting,Looker,Data,1,246,0.4
+2026-11-15,Managed WordPress Hosting,Memcached,Data,1,246,0.4
+2026-11-15,Managed WordPress Hosting,PCI DSS,Security,1,246,0.4
+2026-11-15,Managed WordPress Hosting,Performance Marketing,Business,1,246,0.4
+2026-11-15,Managed WordPress Hosting,Power BI,Data,1,246,0.4
+2026-11-15,Managed WordPress Hosting,Vue.js,Programming,1,246,0.4
+2026-11-15,Managed WordPress Hosting,WordPress VIP,WordPress,1,246,0.4
+2026-11-15,Managed WordPress Hosting,dbt,Data,1,246,0.4

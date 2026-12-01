@@ -27,7 +27,7 @@ functions:
     # that happen to own the billing domain (e.g. "Software Engineer, Billing Engineering").
     patterns: ["finance", "financial analyst", "financial planning", "accountant", "accounting", "payroll", "\\bFP&A\\b", "controller", "billing(?! ?engineer)", "\\bCFO\\b", "treasury", "controladoria"]
   - name: HR / People
-    patterns: ["recruiter", "recruiting", "talent", "people operations", "human resources", "employee experience", "\\bHR\\b", "learning and development"]
+    patterns: ["recruiter", "recruiting", "talent", "people operations", "human resources", "employee experience", "\\bHR\\b", "learning and development", "people business partner"]
   - name: Legal / Compliance
     patterns: ["legal", "counsel", "paralegal", "privacy", "compliance"]
   # Deliberately late: "engineer"/"developer" are greedy, so specific functions

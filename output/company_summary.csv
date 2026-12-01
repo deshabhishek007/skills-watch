@@ -1,12 +1,10 @@
 snapshot_date,company,sector,open_jobs,top_skills,top_function,remote_share_pct
-2026-11-15,DigitalOcean,Managed WordPress Hosting,136,Kubernetes 38.2%; Observability 37.5%; Go 29.4%; Python 27.9%; LLMs 22.8%,Engineering,0.0
-2026-11-15,Newfold Digital,Managed WordPress Hosting,40,WordPress 35.0%; Observability 30.0%; Python 25.0%; CI/CD 22.5%; AWS 20.0%,Customer Support,45.0
-2026-11-15,GoDaddy,Managed WordPress Hosting,28,Python 35.7%; Linux 25.0%; Observability 25.0%; AWS 21.4%; LLMs 21.4%,Engineering,0.0
-2026-11-15,Pantheon,Managed WordPress Hosting,12,WordPress 75.0%; Next.js 58.3%; AWS 50.0%; Google Cloud 50.0%; Observability 41.7%,Engineering,91.7
-2026-11-15,WP Engine,Managed WordPress Hosting,9,WordPress 100.0%; SQL 44.4%; Salesforce 44.4%; CI/CD 33.3%; Docker 33.3%,Sales,0.0
-2026-11-15,Automattic,Managed WordPress Hosting,8,WooCommerce 100.0%; WordPress 100.0%; Partnerships 37.5%; Observability 25.0%; PHP 25.0%,Legal / Compliance,0.0
-2026-11-15,Kinsta,Managed WordPress Hosting,3,WordPress 100.0%; Technical Support 66.7%; Account Management 33.3%; CDN 33.3%; Cloudflare 33.3%,Customer Success,100.0
-2026-11-15,SiteGround,Managed WordPress Hosting,3,Git 100.0%; CI/CD 66.7%; Node.js 66.7%; AI Agents 33.3%; Observability 33.3%,Engineering,0.0
-2026-11-15,Rocket.net,Managed WordPress Hosting,3,Apache 100.0%; CDN 100.0%; Cloudflare 100.0%; DNS 100.0%; Linux 100.0%,Customer Support,100.0
-2026-11-15,Pressable,Managed WordPress Hosting,2,HubSpot 100.0%; WordPress 100.0%; Content Marketing 50.0%; SEO 50.0%; Salesforce 50.0%,Marketing,100.0
-2026-11-15,Servebolt,Managed WordPress Hosting,2,Apache 100.0%; Ansible 50.0%; Bash 50.0%; CI/CD 50.0%; DNS 50.0%,Finance,0.0
+2026-12-01,DigitalOcean,Managed WordPress Hosting,123,Observability 43.1%; Kubernetes 32.5%; Python 26.0%; LLMs 24.4%; Go 23.6%,Engineering,0.0
+2026-12-01,GoDaddy,Managed WordPress Hosting,19,Observability 47.4%; Python 42.1%; Linux 31.6%; Ansible 26.3%; Kubernetes 26.3%,Engineering,0.0
+2026-12-01,WP Engine,Managed WordPress Hosting,13,WordPress 69.2%; AWS 38.5%; Docker 38.5%; Google Cloud 38.5%; Kubernetes 38.5%,Engineering,0.0
+2026-12-01,Pantheon,Managed WordPress Hosting,10,AWS 40.0%; Customer Success 40.0%; Google Cloud 40.0%; Incident Response 40.0%; Next.js 40.0%,Engineering,90.0
+2026-12-01,Automattic,Managed WordPress Hosting,5,WooCommerce 100.0%; WordPress 100.0%; PHP 40.0%; CI/CD 20.0%; GDPR 20.0%,Legal / Compliance,0.0
+2026-12-01,Kinsta,Managed WordPress Hosting,3,WordPress 100.0%; HubSpot 66.7%; Technical Support 66.7%; Account Management 33.3%; CDN 33.3%,Customer Success,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,3,Apache 100.0%; CDN 100.0%; Cloudflare 100.0%; DNS 100.0%; Linux 100.0%,Customer Support,100.0
+2026-12-01,Servebolt,Managed WordPress Hosting,2,Apache 100.0%; Ansible 50.0%; Bash 50.0%; CI/CD 50.0%; DNS 50.0%,Finance,0.0
+2026-12-01,SiteGround,Managed WordPress Hosting,1,AI Agents 100.0%; CI/CD 100.0%; Git 100.0%,Engineering,0.0

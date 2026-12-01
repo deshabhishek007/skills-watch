@@ -1,0 +1,249 @@
+snapshot_date,company,sector,skill,category,jobs_requiring_skill,jobs_analysed,demand_rate
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Observability,Infrastructure,53,123,43.1
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Kubernetes,Infrastructure,40,123,32.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Python,Programming,32,123,26.0
+2026-12-01,DigitalOcean,Managed WordPress Hosting,LLMs,AI,30,123,24.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Go,Programming,29,123,23.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,CI/CD,Infrastructure,20,123,16.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Linux,Infrastructure,19,123,15.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Product Management,Business,17,123,13.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,SQL,Data,16,123,13.0
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Customer Success,Business,14,123,11.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,JavaScript,Programming,14,123,11.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,AI Agents,AI,12,123,9.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,MySQL,Data,11,123,8.9
+2026-12-01,DigitalOcean,Managed WordPress Hosting,RAG,AI,11,123,8.9
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Apache Kafka,Data,10,123,8.1
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Bash,Programming,10,123,8.1
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Docker,Infrastructure,9,123,7.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Machine Learning,AI,9,123,7.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Node.js,Programming,9,123,7.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Partnerships,Business,9,123,7.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Prometheus,Infrastructure,9,123,7.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,C++,Programming,8,123,6.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Git,Infrastructure,8,123,6.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Grafana,Infrastructure,8,123,6.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Helm,Infrastructure,8,123,6.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,PostgreSQL,Data,8,123,6.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Salesforce,Business,8,123,6.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Snowflake,Data,8,123,6.5
+2026-12-01,DigitalOcean,Managed WordPress Hosting,AWS,Cloud,7,123,5.7
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Rust,Programming,7,123,5.7
+2026-12-01,DigitalOcean,Managed WordPress Hosting,DNS,Infrastructure,6,123,4.9
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Terraform,Infrastructure,6,123,4.9
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Apache,Infrastructure,5,123,4.1
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Google Cloud,Cloud,5,123,4.1
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Generative AI,AI,4,123,3.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Incident Response,Security,4,123,3.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Microsoft Azure,Cloud,4,123,3.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Technical Support,Business,4,123,3.3
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Application Security,Security,3,123,2.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,PHP,Programming,3,123,2.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,PyTorch,AI,3,123,2.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Redis,Data,3,123,2.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Ruby,Programming,3,123,2.4
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Ansible,Infrastructure,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Java,Programming,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,OpenTelemetry,Infrastructure,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Risk Management,Business,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,SEO,Business,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,SIEM,Security,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,TensorFlow,AI,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Vector Databases,AI,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,WAF,Security,2,123,1.6
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Account Management,Business,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,CDN,Infrastructure,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Content Marketing,Business,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,GitHub Actions,Infrastructure,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,ISO 27001,Security,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,MLOps,AI,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,MongoDB,Data,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Nginx,Infrastructure,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Project Management,Business,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,Prompt Engineering,AI,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,React,Programming,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,SOC 2,Security,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,TypeScript,Programming,1,123,0.8
+2026-12-01,DigitalOcean,Managed WordPress Hosting,WordPress,WordPress,1,123,0.8
+2026-12-01,GoDaddy,Managed WordPress Hosting,Observability,Infrastructure,9,19,47.4
+2026-12-01,GoDaddy,Managed WordPress Hosting,Python,Programming,8,19,42.1
+2026-12-01,GoDaddy,Managed WordPress Hosting,Linux,Infrastructure,6,19,31.6
+2026-12-01,GoDaddy,Managed WordPress Hosting,Ansible,Infrastructure,5,19,26.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Kubernetes,Infrastructure,5,19,26.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,LLMs,AI,5,19,26.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,CI/CD,Infrastructure,4,19,21.1
+2026-12-01,GoDaddy,Managed WordPress Hosting,Incident Response,Security,4,19,21.1
+2026-12-01,GoDaddy,Managed WordPress Hosting,Terraform,Infrastructure,4,19,21.1
+2026-12-01,GoDaddy,Managed WordPress Hosting,AI Agents,AI,3,19,15.8
+2026-12-01,GoDaddy,Managed WordPress Hosting,AWS,Cloud,3,19,15.8
+2026-12-01,GoDaddy,Managed WordPress Hosting,DNS,Infrastructure,3,19,15.8
+2026-12-01,GoDaddy,Managed WordPress Hosting,Product Management,Business,3,19,15.8
+2026-12-01,GoDaddy,Managed WordPress Hosting,Technical Support,Business,3,19,15.8
+2026-12-01,GoDaddy,Managed WordPress Hosting,Docker,Infrastructure,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,GitHub Actions,Infrastructure,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,Go,Programming,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,Grafana,Infrastructure,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,GraphQL,Programming,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,HubSpot,Business,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,Node.js,Programming,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,Partnerships,Business,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,Plesk,Infrastructure,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,Prometheus,Infrastructure,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,React,Programming,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,SQL,Data,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,TypeScript,Programming,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,WordPress,WordPress,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,WordPress Multisite,WordPress,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,cPanel,Infrastructure,2,19,10.5
+2026-12-01,GoDaddy,Managed WordPress Hosting,Account Management,Business,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Apache,Infrastructure,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Bash,Programming,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,C++,Programming,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,CDN,Infrastructure,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Generative AI,AI,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Git,Infrastructure,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Google Cloud,Cloud,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Java,Programming,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,JavaScript,Programming,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Jenkins,Infrastructure,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Machine Learning,AI,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Microsoft Azure,Cloud,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,MySQL,Data,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,PHP,Programming,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Power BI,Data,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Redis,Data,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,Tableau,Data,1,19,5.3
+2026-12-01,GoDaddy,Managed WordPress Hosting,WAF,Security,1,19,5.3
+2026-12-01,WP Engine,Managed WordPress Hosting,WordPress,WordPress,9,13,69.2
+2026-12-01,WP Engine,Managed WordPress Hosting,AWS,Cloud,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Docker,Infrastructure,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Google Cloud,Cloud,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Kubernetes,Infrastructure,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Observability,Infrastructure,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Prometheus,Infrastructure,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Python,Programming,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,SQL,Data,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Terraform,Infrastructure,5,13,38.5
+2026-12-01,WP Engine,Managed WordPress Hosting,Ansible,Infrastructure,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,Apache,Infrastructure,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,Bash,Programming,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,Cloudflare,Cloud,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,DNS,Infrastructure,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,Grafana,Infrastructure,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,Linux,Infrastructure,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,Load Balancing,Infrastructure,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,Nginx,Infrastructure,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,WAF,Security,3,13,23.1
+2026-12-01,WP Engine,Managed WordPress Hosting,CI/CD,Infrastructure,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,Datadog,Infrastructure,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,Go,Programming,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,Microsoft Azure,Cloud,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,OpenTelemetry,Infrastructure,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,PHP,Programming,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,Ruby,Programming,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,Technical Support,Business,2,13,15.4
+2026-12-01,WP Engine,Managed WordPress Hosting,Customer Success,Business,1,13,7.7
+2026-12-01,WP Engine,Managed WordPress Hosting,HubSpot,Business,1,13,7.7
+2026-12-01,WP Engine,Managed WordPress Hosting,Product Management,Business,1,13,7.7
+2026-12-01,WP Engine,Managed WordPress Hosting,Salesforce,Business,1,13,7.7
+2026-12-01,Pantheon,Managed WordPress Hosting,AWS,Cloud,4,10,40.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Customer Success,Business,4,10,40.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Google Cloud,Cloud,4,10,40.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Incident Response,Security,4,10,40.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Next.js,Programming,4,10,40.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Observability,Infrastructure,4,10,40.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Python,Programming,3,10,30.0
+2026-12-01,Pantheon,Managed WordPress Hosting,WordPress,WordPress,3,10,30.0
+2026-12-01,Pantheon,Managed WordPress Hosting,AI Agents,AI,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Bash,Programming,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Cloudflare,Cloud,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,ISO 27001,Security,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Node.js,Programming,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,React,Programming,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,SOC 2,Security,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Technical Support,Business,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Terraform,Infrastructure,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,TypeScript,Programming,2,10,20.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Account Management,Business,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Go,Programming,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Kubernetes,Infrastructure,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Linux,Infrastructure,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,MariaDB,Data,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Memcached,Data,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,MySQL,Data,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Partnerships,Business,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Project Management,Business,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Redis,Data,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,SQL,Data,1,10,10.0
+2026-12-01,Pantheon,Managed WordPress Hosting,Salesforce,Business,1,10,10.0
+2026-12-01,Automattic,Managed WordPress Hosting,WooCommerce,WordPress,5,5,100.0
+2026-12-01,Automattic,Managed WordPress Hosting,WordPress,WordPress,5,5,100.0
+2026-12-01,Automattic,Managed WordPress Hosting,PHP,Programming,2,5,40.0
+2026-12-01,Automattic,Managed WordPress Hosting,CI/CD,Infrastructure,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,GDPR,Security,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,Gutenberg,WordPress,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,HubSpot,Business,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,JavaScript,Programming,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,Load Balancing,Infrastructure,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,MariaDB,Data,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,MySQL,Data,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,Nginx,Infrastructure,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,Observability,Infrastructure,1,5,20.0
+2026-12-01,Automattic,Managed WordPress Hosting,Salesforce,Business,1,5,20.0
+2026-12-01,Kinsta,Managed WordPress Hosting,WordPress,WordPress,3,3,100.0
+2026-12-01,Kinsta,Managed WordPress Hosting,HubSpot,Business,2,3,66.7
+2026-12-01,Kinsta,Managed WordPress Hosting,Technical Support,Business,2,3,66.7
+2026-12-01,Kinsta,Managed WordPress Hosting,Account Management,Business,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,CDN,Infrastructure,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,Cloudflare,Cloud,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,DNS,Infrastructure,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,Git,Infrastructure,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,JavaScript,Programming,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,Linux,Infrastructure,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,Looker,Data,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,MariaDB,Data,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,MySQL,Data,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,Nginx,Infrastructure,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,PHP,Programming,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,Performance Marketing,Business,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,Salesforce,Business,1,3,33.3
+2026-12-01,Kinsta,Managed WordPress Hosting,WP-CLI,WordPress,1,3,33.3
+2026-12-01,Rocket.net,Managed WordPress Hosting,Apache,Infrastructure,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,CDN,Infrastructure,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,Cloudflare,Cloud,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,DNS,Infrastructure,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,Linux,Infrastructure,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,MySQL,Data,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,Nginx,Infrastructure,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,PHP,Programming,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,Redis,Data,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,WAF,Security,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,WordPress,WordPress,3,3,100.0
+2026-12-01,Rocket.net,Managed WordPress Hosting,Observability,Infrastructure,2,3,66.7
+2026-12-01,Rocket.net,Managed WordPress Hosting,Technical Support,Business,2,3,66.7
+2026-12-01,Rocket.net,Managed WordPress Hosting,WP-CLI,WordPress,2,3,66.7
+2026-12-01,Rocket.net,Managed WordPress Hosting,cPanel,Infrastructure,2,3,66.7
+2026-12-01,Rocket.net,Managed WordPress Hosting,Account Management,Business,1,3,33.3
+2026-12-01,Rocket.net,Managed WordPress Hosting,Bash,Programming,1,3,33.3
+2026-12-01,Rocket.net,Managed WordPress Hosting,Datadog,Infrastructure,1,3,33.3
+2026-12-01,Rocket.net,Managed WordPress Hosting,Incident Response,Security,1,3,33.3
+2026-12-01,Rocket.net,Managed WordPress Hosting,MariaDB,Data,1,3,33.3
+2026-12-01,Servebolt,Managed WordPress Hosting,Apache,Infrastructure,2,2,100.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Ansible,Infrastructure,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Bash,Programming,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,CI/CD,Infrastructure,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,DNS,Infrastructure,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Go,Programming,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Incident Response,Security,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Linux,Infrastructure,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,MariaDB,Data,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,MongoDB,Data,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Node.js,Programming,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Observability,Infrastructure,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,PHP,Programming,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,PostgreSQL,Data,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,Python,Programming,1,2,50.0
+2026-12-01,Servebolt,Managed WordPress Hosting,TypeScript,Programming,1,2,50.0
+2026-12-01,SiteGround,Managed WordPress Hosting,AI Agents,AI,1,1,100.0
+2026-12-01,SiteGround,Managed WordPress Hosting,CI/CD,Infrastructure,1,1,100.0
+2026-12-01,SiteGround,Managed WordPress Hosting,Git,Infrastructure,1,1,100.0

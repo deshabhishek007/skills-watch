@@ -1,14 +1,14 @@
 company,status,jobs_found,source,detail
-WP Engine,success,9,workday,
-Automattic,success,8,automattic,
-Pressable,success,2,greenhouse,
-Pantheon,success,12,greenhouse,
+WP Engine,success,13,workday,4 without description
+Automattic,success,5,automattic,
+Pressable,failed,0,greenhouse,HTTP 404 for https://boards-api.greenhouse.io/v1/boards/pressable/jobs?content=true
+Pantheon,success,10,greenhouse,
 Kinsta,success,3,lever,
-SiteGround,success,3,lever,
+SiteGround,success,1,lever,
 Liquid Web,no_open_jobs,0,generic,
-GoDaddy,success,28,greenhouse,
-DigitalOcean,success,136,greenhouse,
-Newfold Digital,success,40,workday,
+GoDaddy,success,19,greenhouse,
+DigitalOcean,success,123,greenhouse,
+Newfold Digital,failed,0,workday,HTTP 429 for https://web.wd1.myworkdayjobs.com/wday/cxs/web/ExternalCareerSite/jobs
 Rocket.net,success,3,workable,
 Servebolt,success,2,generic,
 GridPane,no_open_jobs,0,generic,

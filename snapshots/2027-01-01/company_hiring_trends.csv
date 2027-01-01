@@ -1,0 +1,8 @@
+company,current_open_jobs,previous_open_jobs,new_jobs,removed_jobs,persistent_jobs
+DigitalOcean,122,123,35,36,87
+GoDaddy,17,19,9,11,8
+Pantheon,11,10,4,3,7
+Kinsta,6,3,4,1,2
+Automattic,4,5,0,1,4
+Rocket.net,3,3,0,0,3
+Servebolt,2,2,0,0,2

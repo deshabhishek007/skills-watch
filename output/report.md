@@ -1,6 +1,6 @@
 # Skills Watch: Managed WordPress Hosting
 
-*Snapshot date: 2026-12-01 · 179 unique open jobs across 9 companies*
+*Snapshot date: 2027-01-01 · 165 unique open jobs across 7 companies*
 
 ## Methodology
 
@@ -10,15 +10,15 @@ Public job postings were collected from official careers sources for 16 companie
 
 | Company | Status | Jobs | Source |
 |---|---|---|---|
-| WP Engine | success | 13 | workday |
-| Automattic | success | 5 | automattic |
-| Pressable | failed | 0 | greenhouse |
-| Pantheon | success | 10 | greenhouse |
-| Kinsta | success | 3 | lever |
-| SiteGround | success | 1 | lever |
+| WP Engine | failed | 0 | workday |
+| Automattic | success | 4 | automattic |
+| Pressable | no_open_jobs | 0 | generic |
+| Pantheon | success | 11 | greenhouse |
+| Kinsta | success | 6 | lever |
+| SiteGround | no_open_jobs | 0 | lever |
 | Liquid Web | no_open_jobs | 0 | generic |
-| GoDaddy | success | 19 | greenhouse |
-| DigitalOcean | success | 123 | greenhouse |
+| GoDaddy | success | 17 | greenhouse |
+| DigitalOcean | success | 122 | greenhouse |
 | Newfold Digital | failed | 0 | workday |
 | Rocket.net | success | 3 | workable |
 | Servebolt | success | 2 | generic |
@@ -37,150 +37,135 @@ Share of all analysed jobs that mention each skill:
 
 | Skill | Category | Jobs | Demand rate |
 |---|---|---|---|
-| Observability | Infrastructure | 75 | 41.9% |
-| Kubernetes | Infrastructure | 51 | 28.5% |
-| Python | Programming | 49 | 27.4% |
-| Go | Programming | 35 | 19.6% |
-| LLMs | AI | 35 | 19.6% |
-| Linux | Infrastructure | 34 | 19.0% |
-| CI/CD | Infrastructure | 29 | 16.2% |
-| WordPress | WordPress | 26 | 14.5% |
-| SQL | Data | 24 | 13.4% |
-| Product Management | Business | 21 | 11.7% |
-| AWS | Cloud | 19 | 10.6% |
-| Customer Success | Business | 19 | 10.6% |
-| AI Agents | AI | 18 | 10.1% |
-| Bash | Programming | 18 | 10.1% |
-| MySQL | Data | 18 | 10.1% |
-| DNS | Infrastructure | 17 | 9.5% |
-| JavaScript | Programming | 17 | 9.5% |
-| Terraform | Infrastructure | 17 | 9.5% |
-| Docker | Infrastructure | 16 | 8.9% |
-| Prometheus | Infrastructure | 16 | 8.9% |
-| Google Cloud | Cloud | 15 | 8.4% |
-| Technical Support | Business | 15 | 8.4% |
-| Apache | Infrastructure | 14 | 7.8% |
-| Incident Response | Security | 14 | 7.8% |
-| Node.js | Programming | 14 | 7.8% |
+| Observability | Infrastructure | 71 | 43.0% |
+| Kubernetes | Infrastructure | 52 | 31.5% |
+| Linux | Infrastructure | 46 | 27.9% |
+| Python | Programming | 42 | 25.5% |
+| Go | Programming | 37 | 22.4% |
+| Customer Success | Business | 24 | 14.5% |
+| DNS | Infrastructure | 24 | 14.5% |
+| LLMs | AI | 24 | 14.5% |
+| CI/CD | Infrastructure | 23 | 13.9% |
+| MySQL | Data | 20 | 12.1% |
+| Technical Support | Business | 20 | 12.1% |
+| AWS | Cloud | 19 | 11.5% |
+| Incident Response | Security | 17 | 10.3% |
+| Product Management | Business | 17 | 10.3% |
+| Docker | Infrastructure | 16 | 9.7% |
+| Prometheus | Infrastructure | 16 | 9.7% |
+| SQL | Data | 16 | 9.7% |
+| Bash | Programming | 15 | 9.1% |
+| Grafana | Infrastructure | 15 | 9.1% |
+| WordPress | WordPress | 15 | 9.1% |
+| AI Agents | AI | 14 | 8.5% |
+| Google Cloud | Cloud | 14 | 8.5% |
+| JavaScript | Programming | 13 | 7.9% |
+| PHP | Programming | 13 | 7.9% |
+| Salesforce | Business | 13 | 7.9% |
 
 ## Top Technologies
 
 | Technology | Category | Jobs | Demand rate |
 |---|---|---|---|
-| Observability | Infrastructure | 75 | 41.9% |
-| Kubernetes | Infrastructure | 51 | 28.5% |
-| Python | Programming | 49 | 27.4% |
-| Go | Programming | 35 | 19.6% |
-| LLMs | AI | 35 | 19.6% |
-| Linux | Infrastructure | 34 | 19.0% |
-| CI/CD | Infrastructure | 29 | 16.2% |
-| WordPress | WordPress | 26 | 14.5% |
-| SQL | Data | 24 | 13.4% |
-| AWS | Cloud | 19 | 10.6% |
-| AI Agents | AI | 18 | 10.1% |
-| Bash | Programming | 18 | 10.1% |
-| MySQL | Data | 18 | 10.1% |
-| DNS | Infrastructure | 17 | 9.5% |
-| JavaScript | Programming | 17 | 9.5% |
-| Terraform | Infrastructure | 17 | 9.5% |
-| Docker | Infrastructure | 16 | 8.9% |
-| Prometheus | Infrastructure | 16 | 8.9% |
-| Google Cloud | Cloud | 15 | 8.4% |
-| Apache | Infrastructure | 14 | 7.8% |
+| Observability | Infrastructure | 71 | 43.0% |
+| Kubernetes | Infrastructure | 52 | 31.5% |
+| Linux | Infrastructure | 46 | 27.9% |
+| Python | Programming | 42 | 25.5% |
+| Go | Programming | 37 | 22.4% |
+| DNS | Infrastructure | 24 | 14.5% |
+| LLMs | AI | 24 | 14.5% |
+| CI/CD | Infrastructure | 23 | 13.9% |
+| MySQL | Data | 20 | 12.1% |
+| AWS | Cloud | 19 | 11.5% |
+| Incident Response | Security | 17 | 10.3% |
+| Docker | Infrastructure | 16 | 9.7% |
+| Prometheus | Infrastructure | 16 | 9.7% |
+| SQL | Data | 16 | 9.7% |
+| Bash | Programming | 15 | 9.1% |
+| Grafana | Infrastructure | 15 | 9.1% |
+| WordPress | WordPress | 15 | 9.1% |
+| AI Agents | AI | 14 | 8.5% |
+| Google Cloud | Cloud | 14 | 8.5% |
+| JavaScript | Programming | 13 | 7.9% |
 
 ## Hiring by Company
 
 | Company | Open jobs | Top function | Top skills |
 |---|---|---|---|
-| DigitalOcean | 123 | Engineering | Observability, Kubernetes, Python, LLMs, Go |
-| GoDaddy | 19 | Engineering | Observability, Python, Linux, Ansible, Kubernetes |
-| WP Engine | 13 | Engineering | WordPress, AWS, Docker, Google Cloud, Kubernetes |
-| Pantheon | 10 | Engineering | AWS, Customer Success, Google Cloud, Incident Response, Next.js |
-| Automattic | 5 | Legal / Compliance | WooCommerce, WordPress, PHP, CI/CD, GDPR |
-| Kinsta | 3 | Customer Success | WordPress, HubSpot, Technical Support, Account Management, CDN |
+| DigitalOcean | 122 | Engineering | Observability, Kubernetes, Go, Linux, Python |
+| GoDaddy | 17 | Sales | Python, CI/CD, AWS, LLMs, Linux |
+| Pantheon | 11 | Engineering | AWS, Google Cloud, Customer Success, Incident Response, Python |
+| Kinsta | 6 | Customer Support | WordPress, CDN, Cloudflare, DNS, Git |
+| Automattic | 4 | Legal / Compliance | WooCommerce, WordPress, PHP, CI/CD, GDPR |
 | Rocket.net | 3 | Customer Support | Apache, CDN, Cloudflare, DNS, Linux |
 | Servebolt | 2 | Finance | Apache, Ansible, Bash, CI/CD, DNS |
-| SiteGround | 1 | Engineering | AI Agents, CI/CD, Git |
 
 ## Skills by Company
 
-### DigitalOcean — 123 jobs
+### DigitalOcean — 122 jobs
 
 | Skill | Jobs | Demand rate |
 |---|---|---|
-| Observability | 53 | 43.1% |
-| Kubernetes | 40 | 32.5% |
-| Python | 32 | 26.0% |
-| LLMs | 30 | 24.4% |
-| Go | 29 | 23.6% |
-| CI/CD | 20 | 16.3% |
-| Linux | 19 | 15.4% |
-| Product Management | 17 | 13.8% |
+| Observability | 60 | 49.2% |
+| Kubernetes | 48 | 39.3% |
+| Go | 33 | 27.0% |
+| Linux | 32 | 26.2% |
+| Python | 30 | 24.6% |
+| Customer Success | 19 | 15.6% |
+| LLMs | 18 | 14.8% |
+| CI/CD | 15 | 12.3% |
 
-### GoDaddy — 19 jobs
-
-| Skill | Jobs | Demand rate |
-|---|---|---|
-| Observability | 9 | 47.4% |
-| Python | 8 | 42.1% |
-| Linux | 6 | 31.6% |
-| Ansible | 5 | 26.3% |
-| Kubernetes | 5 | 26.3% |
-| LLMs | 5 | 26.3% |
-| CI/CD | 4 | 21.1% |
-| Incident Response | 4 | 21.1% |
-
-### WP Engine — 13 jobs
+### GoDaddy — 17 jobs
 
 | Skill | Jobs | Demand rate |
 |---|---|---|
-| WordPress | 9 | 69.2% |
-| AWS | 5 | 38.5% |
-| Docker | 5 | 38.5% |
-| Google Cloud | 5 | 38.5% |
-| Kubernetes | 5 | 38.5% |
-| Observability | 5 | 38.5% |
-| Prometheus | 5 | 38.5% |
-| Python | 5 | 38.5% |
+| Python | 7 | 41.2% |
+| CI/CD | 6 | 35.3% |
+| AWS | 5 | 29.4% |
+| LLMs | 5 | 29.4% |
+| Linux | 5 | 29.4% |
+| Ansible | 4 | 23.5% |
+| Observability | 4 | 23.5% |
+| Bash | 3 | 17.6% |
 
-### Pantheon — 10 jobs
-
-| Skill | Jobs | Demand rate |
-|---|---|---|
-| AWS | 4 | 40.0% |
-| Customer Success | 4 | 40.0% |
-| Google Cloud | 4 | 40.0% |
-| Incident Response | 4 | 40.0% |
-| Next.js | 4 | 40.0% |
-| Observability | 4 | 40.0% |
-| Python | 3 | 30.0% |
-| WordPress | 3 | 30.0% |
-
-### Automattic — 5 jobs ⚠️ *small sample (5 jobs) — treat rates as indicative only*
+### Pantheon — 11 jobs
 
 | Skill | Jobs | Demand rate |
 |---|---|---|
-| WooCommerce | 5 | 100.0% |
-| WordPress | 5 | 100.0% |
-| PHP | 2 | 40.0% |
-| CI/CD | 1 | 20.0% |
-| GDPR | 1 | 20.0% |
-| Gutenberg | 1 | 20.0% |
-| HubSpot | 1 | 20.0% |
-| JavaScript | 1 | 20.0% |
+| AWS | 5 | 45.5% |
+| Google Cloud | 5 | 45.5% |
+| Customer Success | 4 | 36.4% |
+| Incident Response | 4 | 36.4% |
+| Python | 4 | 36.4% |
+| Bash | 3 | 27.3% |
+| Next.js | 3 | 27.3% |
+| Observability | 3 | 27.3% |
 
-### Kinsta — 3 jobs ⚠️ *small sample (3 jobs) — treat rates as indicative only*
+### Kinsta — 6 jobs ⚠️ *small sample (6 jobs) — treat rates as indicative only*
 
 | Skill | Jobs | Demand rate |
 |---|---|---|
-| WordPress | 3 | 100.0% |
-| HubSpot | 2 | 66.7% |
-| Technical Support | 2 | 66.7% |
-| Account Management | 1 | 33.3% |
-| CDN | 1 | 33.3% |
-| Cloudflare | 1 | 33.3% |
-| DNS | 1 | 33.3% |
-| Git | 1 | 33.3% |
+| WordPress | 6 | 100.0% |
+| CDN | 4 | 66.7% |
+| Cloudflare | 4 | 66.7% |
+| DNS | 4 | 66.7% |
+| Git | 4 | 66.7% |
+| Linux | 4 | 66.7% |
+| MariaDB | 4 | 66.7% |
+| MySQL | 4 | 66.7% |
+
+### Automattic — 4 jobs ⚠️ *small sample (4 jobs) — treat rates as indicative only*
+
+| Skill | Jobs | Demand rate |
+|---|---|---|
+| WooCommerce | 4 | 100.0% |
+| WordPress | 4 | 100.0% |
+| PHP | 2 | 50.0% |
+| CI/CD | 1 | 25.0% |
+| GDPR | 1 | 25.0% |
+| Gutenberg | 1 | 25.0% |
+| JavaScript | 1 | 25.0% |
+| Load Balancing | 1 | 25.0% |
 
 ### Rocket.net — 3 jobs ⚠️ *small sample (3 jobs) — treat rates as indicative only*
 
@@ -208,56 +193,47 @@ Share of all analysed jobs that mention each skill:
 | Incident Response | 1 | 50.0% |
 | Linux | 1 | 50.0% |
 
-### SiteGround — 1 jobs ⚠️ *small sample (1 jobs) — treat rates as indicative only*
-
-| Skill | Jobs | Demand rate |
-|---|---|---|
-| AI Agents | 1 | 100.0% |
-| CI/CD | 1 | 100.0% |
-| Git | 1 | 100.0% |
-
 ## Job Function Analysis
 
 | Function | Jobs | Share |
 |---|---|---|
-| Engineering | 49 | 27.4% |
-| Infrastructure / SRE | 37 | 20.7% |
-| Security | 21 | 11.7% |
-| Sales | 12 | 6.7% |
-| AI / Machine Learning | 10 | 5.6% |
-| Marketing | 9 | 5.0% |
-| Product | 9 | 5.0% |
-| Customer Support | 7 | 3.9% |
-| Customer Success | 6 | 3.4% |
-| Design | 6 | 3.4% |
-| Legal / Compliance | 3 | 1.7% |
-| Data / Analytics | 2 | 1.1% |
-| Finance | 2 | 1.1% |
-| HR / People | 2 | 1.1% |
-| Operations | 2 | 1.1% |
-| Other | 2 | 1.1% |
+| Engineering | 42 | 25.5% |
+| Infrastructure / SRE | 37 | 22.4% |
+| Customer Support | 16 | 9.7% |
+| Security | 15 | 9.1% |
+| Sales | 12 | 7.3% |
+| AI / Machine Learning | 11 | 6.7% |
+| Marketing | 10 | 6.1% |
+| Product | 6 | 3.6% |
+| Design | 5 | 3.0% |
+| Customer Success | 2 | 1.2% |
+| Finance | 2 | 1.2% |
+| HR / People | 2 | 1.2% |
+| Legal / Compliance | 2 | 1.2% |
+| Data / Analytics | 1 | 0.6% |
+| Operations | 1 | 0.6% |
+| Other | 1 | 0.6% |
 
 ## Seniority Mix
 
 | Level | Jobs | Share |
 |---|---|---|
-| Senior | 57 | 31.8% |
-| Lead / Staff | 46 | 25.7% |
-| Manager | 41 | 22.9% |
-| Unknown | 22 | 12.3% |
-| Director | 9 | 5.0% |
-| Entry Level | 2 | 1.1% |
-| Mid Level | 1 | 0.6% |
-| VP | 1 | 0.6% |
+| Senior | 60 | 36.4% |
+| Lead / Staff | 33 | 20.0% |
+| Manager | 29 | 17.6% |
+| Unknown | 21 | 12.7% |
+| Director | 10 | 6.1% |
+| Entry Level | 6 | 3.6% |
+| Mid Level | 3 | 1.8% |
+| VP | 3 | 1.8% |
 
 ## Remote Work Analysis
 
 | Arrangement | Jobs | Share |
 |---|---|---|
-| On-site | 156 | 87.2% |
-| Remote | 15 | 8.4% |
-| Unknown | 7 | 3.9% |
-| Hybrid | 1 | 0.6% |
+| On-site | 140 | 84.8% |
+| Remote | 19 | 11.5% |
+| Unknown | 6 | 3.6% |
 
 ## Location Analysis
 
@@ -265,15 +241,15 @@ Coarse geography inferred from raw location text (raw text preserved in `jobs.cs
 
 | Region | Jobs | Share |
 |---|---|---|
-| Other | 119 | 66.5% |
-| United States | 21 | 11.7% |
-| India | 14 | 7.8% |
-| Unknown | 7 | 3.9% |
-| Europe | 7 | 3.9% |
-| Canada | 5 | 2.8% |
-| United Kingdom | 3 | 1.7% |
-| Latin America | 2 | 1.1% |
-| APAC | 1 | 0.6% |
+| Other | 106 | 64.2% |
+| United States | 21 | 12.7% |
+| India | 17 | 10.3% |
+| Unknown | 6 | 3.6% |
+| Canada | 4 | 2.4% |
+| Europe | 4 | 2.4% |
+| APAC | 3 | 1.8% |
+| United Kingdom | 2 | 1.2% |
+| Latin America | 2 | 1.2% |
 
 ## Demand Over Time
 
@@ -281,38 +257,41 @@ Coarse geography inferred from raw location text (raw text preserved in `jobs.cs
 
 ![company jobs](charts/company_jobs.svg)
 
-## Changes Since Previous Snapshot (2026-11-15)
+## Changes Since Previous Snapshot (2026-12-01)
 
 | Skill | Now | Then | Change |
 |---|---|---|---|
-| Observability | 41.9% | 34.1% | +7.8 pp |
-| WordPress | 14.5% | 20.3% | -5.8 pp |
-| Microsoft Azure | 3.9% | 9.3% | -5.4 pp |
-| CI/CD | 16.2% | 20.3% | -4.1 pp |
-| AWS | 10.6% | 14.6% | -4.0 pp |
-| Prometheus | 8.9% | 4.9% | +4.0 pp |
-| Google Cloud | 8.4% | 11.8% | -3.4 pp |
-| Bash | 10.1% | 6.9% | +3.2 pp |
-| Git | 6.1% | 9.3% | -3.2 pp |
-| Grafana | 7.3% | 4.1% | +3.2 pp |
+| Linux | 27.9% | 19.0% | +8.9 pp |
+| WordPress | 9.1% | 14.5% | -5.4 pp |
+| LLMs | 14.5% | 19.6% | -5.1 pp |
+| DNS | 14.5% | 9.5% | +5.0 pp |
+| Terraform | 4.8% | 9.5% | -4.7 pp |
+| Customer Success | 14.5% | 10.6% | +3.9 pp |
+| RAG | 2.4% | 6.1% | -3.7 pp |
+| SQL | 9.7% | 13.4% | -3.7 pp |
+| Technical Support | 12.1% | 8.4% | +3.7 pp |
+| WAF | 1.8% | 5.0% | -3.2 pp |
 
-**No longer appearing:** PCI DSS, Vue.js, WordPress VIP, dbt
+**Newly appearing skills:** B2B Sales, Laravel
+
+**No longer appearing:** Plesk, Risk Management, SEO, WordPress Multisite, Content Marketing
 
 ## Notable Hiring Signals
 
-*Read every trend below with one caveat: Newfold Digital (40 postings in the 2026-11-15 snapshot) and Pressable (2) could not be collected today, so the headline "Then" figures include companies that are missing from "Now". Where it matters, a like-for-like figure (the same 9 companies in both snapshots: 204 jobs then, 179 now) is given alongside.*
+*Read the trends with two caveats. WP Engine (13 postings in the 2026-12-01 snapshot) could not be collected today (HTTP 429), so like-for-like figures below compare only the 7 companies with postings in both snapshots: 165 jobs then, 165 now. Some employers also list one role once per location, so each mover was re-checked with repeated titles counted once (114 distinct titles then, 109 now).*
 
-- **Observability is the biggest riser:** it appeared in 41.9% of vacancies, up from 34.1% (+7.8 pp). Like-for-like the rise is still +6.6 pp (35.3% → 41.9%), so it isn't a side effect of Newfold's absence. Related tooling rose with it: Prometheus 4.9% → 8.9% (+4.0 pp) and Grafana 4.1% → 7.3% (+3.2 pp). Mentions are strongest at GoDaddy (9 of 19 postings, 47.4%) and DigitalOcean (53 of 123, 43.1%).
-- **Most of WordPress's drop comes from the missing company:** the headline fall is 20.3% → 14.5% (−5.8 pp), but Newfold alone accounted for 14 of last snapshot's WordPress-mentioning postings. Like-for-like the fall is 16.7% → 14.5% (−2.2 pp). Among dedicated WordPress hosts it stays dominant: 9 of WP Engine's 13 postings mention it (69.2%).
-- **Fewer postings name a cloud platform:** Microsoft Azure 9.3% → 3.9%, AWS 14.6% → 10.6%, Google Cloud 11.8% → 8.4%. Newfold contributed 8 Azure and 8 AWS postings last time, but like-for-like the declines are still about −3 pp each, so fewer postings asked for these platforms even among the same 9 companies.
-- **AI skills keep edging up:** LLMs 17.9% → 19.6% (+1.7 pp; +1.5 pp like-for-like) and AI agents 8.1% → 10.1% (+2.0 pp). Most of the volume is at DigitalOcean (30 of 123 postings mention LLMs, 24.4%). GoDaddy's share is similar (5 of 19, 26.3%), but on a much smaller base.
-- **Hiring volume moved in opposite directions:** DigitalOcean's open postings fell from 136 to 123 (25 removed, 12 new) and GoDaddy's from 28 to 19, while WP Engine's rose from 9 to 13 (5 new). SiteGround (3 → 1), Automattic (8 → 5), Kinsta, Rocket.net and Servebolt each have fewer than 10 postings, so their counts and rates aren't reliable signals.
-- **One company sets most of the sector rates:** DigitalOcean posted 123 of the 179 vacancies analysed (69%), so sector-wide demand rates mostly reflect cloud-platform hiring there rather than WordPress hosting specifically.
+- **Linux is the biggest riser:** it appeared in 27.9% of vacancies, up from 19.0% (+8.9 pp; +9.1 pp like-for-like). With repeated titles counted once it still rises, 24.6% → 31.2%. The new mentions come largely from support, data-centre and virtualization roles at DigitalOcean.
+- **DNS and technical support rose with new support roles:** DNS 9.5% → 14.5% (+5.0 pp) and technical support 8.4% → 12.1% (+3.7 pp); both also rise with repeated titles counted once. The new postings behind this are mainly DigitalOcean cloud support roles and three regional Kinsta support roles (Kinsta has only 6 postings, a small sample).
+- **LLM mentions fell, but less than the headline suggests:** 19.6% → 14.5% (−5.1 pp; −6.7 pp like-for-like). Ten of the removed postings were two DigitalOcean roles listed five times each; with repeated titles counted once the fall is only 19.3% → 17.4%.
+- **WordPress's drop comes mostly from the missing company:** the headline fall is 14.5% → 9.1% (−5.4 pp), but WP Engine alone accounted for 9 of last snapshot's 26 WordPress-mentioning postings. Like-for-like the fall is 10.3% → 9.1% (−1.2 pp).
+- **Observability remains the most-mentioned skill, without a clear trend:** it appeared in 43.0% of vacancies (41.9% before), but with repeated titles counted once its share falls, 43.0% → 37.6%, so the small headline rise is not a reliable signal.
+- **One company sets most of the sector rates:** DigitalOcean posted 122 of the 165 vacancies analysed (74%), with 35 new and 36 removed since 2026-12-01. Sector-wide rates mostly reflect cloud-platform hiring there rather than WordPress hosting specifically.
+
+*Collection note: WPX Hosting is listed as "no_open_jobs", but its careers site returned a bot-verification page, so its openings are unknown, not zero. WP Engine and Newfold Digital are likewise unknown.*
 
 ## Data Quality and Limitations
 
-- 9 of 16 companies collected successfully.
-- 4 of 179 jobs had no retrievable description; their skills come from titles only and are undercounted.
+- 7 of 16 companies collected successfully.
 - Demand rates measure mentions in job postings, not production usage.
 - Companies publishing one listing for several openings (or several listings for one opening) skew counts; stable ATS IDs limit but don't eliminate this.
 - Large diversified companies (e.g. GoDaddy, DigitalOcean, Newfold) hire far beyond managed WordPress hosting; their postings reflect the whole business.

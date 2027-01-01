@@ -70,6 +70,10 @@ Infrastructure:
   - Jenkins
   - Helm
   - Argo CD
+  - KVM
+  - eBPF
+  - gRPC
+  - BGP
 
 Data:
   - SQL

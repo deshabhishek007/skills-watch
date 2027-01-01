@@ -1,0 +1,8 @@
+snapshot_date,company,sector,open_jobs,top_skills,top_function,remote_share_pct
+2027-01-01,DigitalOcean,Managed WordPress Hosting,122,Observability 49.2%; Kubernetes 39.3%; Go 27.0%; Linux 26.2%; Python 24.6%,Engineering,0.0
+2027-01-01,GoDaddy,Managed WordPress Hosting,17,Python 41.2%; CI/CD 35.3%; AWS 29.4%; LLMs 29.4%; Linux 29.4%,Sales,0.0
+2027-01-01,Pantheon,Managed WordPress Hosting,11,AWS 45.5%; Google Cloud 45.5%; Customer Success 36.4%; Incident Response 36.4%; Python 36.4%,Engineering,90.9
+2027-01-01,Kinsta,Managed WordPress Hosting,6,WordPress 100.0%; CDN 66.7%; Cloudflare 66.7%; DNS 66.7%; Git 66.7%,Customer Support,100.0
+2027-01-01,Automattic,Managed WordPress Hosting,4,WooCommerce 100.0%; WordPress 100.0%; PHP 50.0%; CI/CD 25.0%; GDPR 25.0%,Legal / Compliance,0.0
+2027-01-01,Rocket.net,Managed WordPress Hosting,3,Apache 100.0%; CDN 100.0%; Cloudflare 100.0%; DNS 100.0%; Linux 100.0%,Customer Support,100.0
+2027-01-01,Servebolt,Managed WordPress Hosting,2,Apache 100.0%; Ansible 50.0%; Bash 50.0%; CI/CD 50.0%; DNS 50.0%,Finance,0.0

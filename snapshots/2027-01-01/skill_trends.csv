@@ -1,0 +1,89 @@
+skill,current_demand_rate,previous_demand_rate,change_pp,current_rank,previous_rank,status
+Linux,27.9,19.0,8.9,3,6,continuing
+WordPress,9.1,14.5,-5.4,20,8,continuing
+LLMs,14.5,19.6,-5.1,8,5,continuing
+DNS,14.5,9.5,5.0,7,16,continuing
+Terraform,4.8,9.5,-4.7,42,18,continuing
+Customer Success,14.5,10.6,3.9,6,12,continuing
+RAG,2.4,6.1,-3.7,54,32,continuing
+SQL,9.7,13.4,-3.7,17,9,continuing
+Technical Support,12.1,8.4,3.7,11,22,continuing
+WAF,1.8,5.0,-3.2,62,39,continuing
+Apache,4.8,7.8,-3.0,35,23,continuing
+Kubernetes,31.5,28.5,3.0,2,2,continuing
+Go,22.4,19.6,2.8,5,4,continuing
+Incident Response,10.3,7.8,2.5,13,24,continuing
+PyTorch,4.2,1.7,2.5,46,63,continuing
+TensorFlow,3.6,1.1,2.5,48,73,continuing
+CI/CD,13.9,16.2,-2.3,9,7,continuing
+Load Balancing,4.2,2.2,2.0,44,54,continuing
+MariaDB,4.8,2.8,2.0,39,50,continuing
+MySQL,12.1,10.1,2.0,10,15,continuing
+Ansible,4.2,6.1,-1.9,43,30,continuing
+Project Management,3.0,1.1,1.9,53,69,continuing
+Python,25.5,27.4,-1.9,4,3,continuing
+WP-CLI,3.6,1.7,1.9,50,65,continuing
+Grafana,9.1,7.3,1.8,19,26,continuing
+PostgreSQL,6.7,5.0,1.7,29,38,continuing
+AI Agents,8.5,10.1,-1.6,21,13,continuing
+JavaScript,7.9,9.5,-1.6,23,17,continuing
+Microsoft Azure,5.5,3.9,1.6,33,43,continuing
+Redis,6.1,4.5,1.6,31,41,continuing
+CDN,4.8,3.4,1.4,37,45,continuing
+Machine Learning,4.2,5.6,-1.4,45,34,continuing
+Product Management,10.3,11.7,-1.4,14,10,continuing
+Git,7.3,6.1,1.2,26,31,continuing
+Salesforce,7.9,6.7,1.2,25,29,continuing
+Datadog,0.6,1.7,-1.1,71,59,continuing
+Node.js,6.7,7.8,-1.1,27,25,continuing
+Observability,43.0,41.9,1.1,1,1,continuing
+Plesk,0.0,1.1,-1.1,,68,gone
+Risk Management,0.0,1.1,-1.1,,70,gone
+SEO,0.0,1.1,-1.1,,71,gone
+WordPress Multisite,0.0,1.1,-1.1,,75,gone
+Account Management,1.8,2.8,-1.0,57,48,continuing
+Bash,9.1,10.1,-1.0,18,14,continuing
+OpenTelemetry,1.2,2.2,-1.0,67,56,continuing
+React,1.8,2.8,-1.0,61,51,continuing
+cPanel,1.2,2.2,-1.0,69,57,continuing
+AWS,11.5,10.6,0.9,12,11,continuing
+Rust,4.8,3.9,0.9,40,44,continuing
+Docker,9.7,8.9,0.8,15,19,continuing
+Prometheus,9.7,8.9,0.8,16,20,continuing
+Ruby,3.6,2.8,0.8,47,52,continuing
+MongoDB,1.8,1.1,0.7,59,67,continuing
+SOC 2,2.4,1.7,0.7,55,64,continuing
+B2B Sales,0.6,0.0,0.6,70,,new
+Content Marketing,0.0,0.6,-0.6,,76,gone
+GDPR,1.2,0.6,0.6,64,77,continuing
+Laravel,0.6,0.0,0.6,75,,new
+PHP,7.9,7.3,0.6,24,27,continuing
+Prompt Engineering,1.2,0.6,0.6,68,85,continuing
+Apache Kafka,6.1,5.6,0.5,30,33,continuing
+Application Security,1.2,1.7,-0.5,63,58,continuing
+Cloudflare,5.5,5.0,0.5,32,36,continuing
+GraphQL,0.6,1.1,-0.5,72,66,continuing
+ISO 27001,1.2,1.7,-0.5,65,61,continuing
+Java,1.2,1.7,-0.5,66,62,continuing
+Nginx,5.5,5.0,0.5,34,37,continuing
+SIEM,0.6,1.1,-0.5,81,72,continuing
+Vector Databases,0.6,1.1,-0.5,83,74,continuing
+HubSpot,3.0,3.4,-0.4,52,46,continuing
+Next.js,1.8,2.2,-0.4,60,55,continuing
+WooCommerce,2.4,2.8,-0.4,56,53,continuing
+Helm,4.8,4.5,0.3,38,40,continuing
+Snowflake,4.8,4.5,0.3,41,42,continuing
+C++,4.8,5.0,-0.2,36,35,continuing
+Generative AI,3.0,2.8,0.2,51,49,continuing
+TypeScript,3.6,3.4,0.2,49,47,continuing
+GitHub Actions,1.8,1.7,0.1,58,60,continuing
+Google Cloud,8.5,8.4,0.1,22,21,continuing
+Gutenberg,0.6,0.6,0.0,73,78,continuing
+Jenkins,0.6,0.6,0.0,74,79,continuing
+Looker,0.6,0.6,0.0,76,80,continuing
+MLOps,0.6,0.6,0.0,77,81,continuing
+Memcached,0.6,0.6,0.0,78,82,continuing
+Partnerships,6.7,6.7,0.0,28,28,continuing
+Performance Marketing,0.6,0.6,0.0,79,83,continuing
+Power BI,0.6,0.6,0.0,80,84,continuing
+Tableau,0.6,0.6,0.0,82,86,continuing

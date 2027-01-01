@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380"
+     viewBox="0 0 720 380" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+  <rect x="0.5" y="0.5" width="719" height="379" rx="8"
+        fill="#fcfcfb" stroke="rgba(11,11,11,0.10)"/>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#0b0b0b">Top skills by demand rate</text>
+  <text x="20" y="48" font-size="12" fill="#52514e">Share of 165 unique open jobs mentioning each skill · snapshot 2027-01-01</text>
+  <text x="125" y="79" font-size="12" fill="#52514e" text-anchor="end">Observability</text>
+  <path d="M133,68 h513.0 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-513.0 z" fill="#2a78d6"/>
+  <text x="656.0" y="79" font-size="12" fill="#0b0b0b" font-weight="600">43.0%</text>
+  <text x="125" y="109" font-size="12" fill="#52514e" text-anchor="end">Kubernetes</text>
+  <path d="M133,98 h374.7 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-374.7 z" fill="#2a78d6"/>
+  <text x="517.7" y="109" font-size="12" fill="#0b0b0b" font-weight="600">31.5%</text>
+  <text x="125" y="139" font-size="12" fill="#52514e" text-anchor="end">Linux</text>
+  <path d="M133,128 h331.4 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-331.4 z" fill="#2a78d6"/>
+  <text x="474.4" y="139" font-size="12" fill="#0b0b0b" font-weight="600">27.9%</text>
+  <text x="125" y="169" font-size="12" fill="#52514e" text-anchor="end">Python</text>
+  <path d="M133,158 h302.6 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-302.6 z" fill="#2a78d6"/>
+  <text x="445.6" y="169" font-size="12" fill="#0b0b0b" font-weight="600">25.5%</text>
+  <text x="125" y="199" font-size="12" fill="#52514e" text-anchor="end">Go</text>
+  <path d="M133,188 h265.3 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-265.3 z" fill="#2a78d6"/>
+  <text x="408.3" y="199" font-size="12" fill="#0b0b0b" font-weight="600">22.4%</text>
+  <text x="125" y="229" font-size="12" fill="#52514e" text-anchor="end">Customer Success</text>
+  <path d="M133,218 h170.3 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-170.3 z" fill="#2a78d6"/>
+  <text x="313.3" y="229" font-size="12" fill="#0b0b0b" font-weight="600">14.5%</text>
+  <text x="125" y="259" font-size="12" fill="#52514e" text-anchor="end">DNS</text>
+  <path d="M133,248 h170.3 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-170.3 z" fill="#2a78d6"/>
+  <text x="313.3" y="259" font-size="12" fill="#0b0b0b" font-weight="600">14.5%</text>
+  <text x="125" y="289" font-size="12" fill="#52514e" text-anchor="end">LLMs</text>
+  <path d="M133,278 h170.3 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-170.3 z" fill="#2a78d6"/>
+  <text x="313.3" y="289" font-size="12" fill="#0b0b0b" font-weight="600">14.5%</text>
+  <text x="125" y="319" font-size="12" fill="#52514e" text-anchor="end">CI/CD</text>
+  <path d="M133,308 h163.1 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-163.1 z" fill="#2a78d6"/>
+  <text x="306.1" y="319" font-size="12" fill="#0b0b0b" font-weight="600">13.9%</text>
+  <text x="125" y="349" font-size="12" fill="#52514e" text-anchor="end">MySQL</text>
+  <path d="M133,338 h141.5 a4,4 0 0 1 4,4 v4 a4,4 0 0 1 -4,4 h-141.5 z" fill="#2a78d6"/>
+  <text x="284.5" y="349" font-size="12" fill="#0b0b0b" font-weight="600">12.1%</text>
+  <line x1="133" y1="60" x2="133" y2="364" stroke="#c3c2b7"/>
+</svg>

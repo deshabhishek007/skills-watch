@@ -14,4 +14,4 @@ Servebolt,success,2,generic,
 GridPane,no_open_jobs,0,generic,
 Convesio,disabled,0,,
 10Web,no_open_jobs,0,bamboohr,
-WPX Hosting,no_open_jobs,0,generic,
+WPX Hosting,failed,0,generic,"bot-verification page at https://join.wpx.net/, openings unknown"

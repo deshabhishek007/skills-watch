@@ -24,6 +24,12 @@ EMBEDDED_ATS = re.compile(
     r"jobs\.ashbyhq\.com|apply\.workable\.com|\w+\.bamboohr\.com|"
     r"myworkdayjobs\.com|jobs\.smartrecruiters\.com|\w+\.recruitee\.com)/([\w-]+)",
 )
+# Challenge pages served with HTTP 200. Matched by title or challenge path, not by
+# any CAPTCHA mention: real careers pages can carry a CAPTCHA on a form.
+BOT_CHALLENGE = re.compile(
+    r"<title>\s*(bot verification|just a moment|attention required! \| cloudflare)|/\.lsrecap/",
+    re.IGNORECASE,
+)
 MAX_POSTINGS = 60
 # Nav/footer links that match JOB_LINK_HINT but aren't postings
 BORING_PATHS = re.compile(r"^/?(#|$)|(privacy|terms|login|signin|blog|about)", re.IGNORECASE)
@@ -46,6 +52,9 @@ class GenericCollector(Collector):
         if not company.careers_url:
             raise FetchError("no careers_url configured")
         page = self.client.get(company.careers_url)
+
+        if BOT_CHALLENGE.search(page):
+            raise FetchError(f"bot-verification page at {company.careers_url}, openings unknown")
 
         m = EMBEDDED_ATS.search(page)
         if m:

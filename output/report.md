@@ -25,9 +25,9 @@ Public job postings were collected from official careers sources for 16 companie
 | GridPane | no_open_jobs | 0 | generic |
 | Convesio | disabled | 0 | — |
 | 10Web | no_open_jobs | 0 | bamboohr |
-| WPX Hosting | no_open_jobs | 0 | generic |
+| WPX Hosting | failed | 0 | generic |
 
-*2 of 16 companies could not be collected; their hiring is **not** included in the numbers below.*
+*3 of 16 companies could not be collected; their hiring is **not** included in the numbers below.*
 
 ## Top Skills
 
@@ -287,7 +287,7 @@ Coarse geography inferred from raw location text (raw text preserved in `jobs.cs
 - **Observability remains the most-mentioned skill, without a clear trend:** it appeared in 43.0% of vacancies (41.9% before), but with repeated titles counted once its share falls, 43.0% → 37.6%, so the small headline rise is not a reliable signal.
 - **One company sets most of the sector rates:** DigitalOcean posted 122 of the 165 vacancies analysed (74%), with 35 new and 36 removed since 2026-12-01. Sector-wide rates mostly reflect cloud-platform hiring there rather than WordPress hosting specifically.
 
-*Collection note: WPX Hosting is listed as "no_open_jobs", but its careers site returned a bot-verification page, so its openings are unknown, not zero. WP Engine and Newfold Digital are likewise unknown.*
+*Collection note: WPX Hosting's careers site returned a bot-verification page, and WP Engine and Newfold Digital were rate-limited (HTTP 429). Openings at all three are unknown, not zero.*
 
 ## Data Quality and Limitations
 
